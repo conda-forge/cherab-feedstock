@@ -1,5 +1,5 @@
 context:
-  version: "1.6.0"
+  version: "1.6.1"
 
 package:
   name: cherab
@@ -7,13 +7,13 @@ package:
 
 source:
   url: https://github.com/cherab/core/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: ae20c3f2c32602e4c347fc8e80a3d7ce9000e6467af2f940cd562141604f7d38
-  patches: 
+  sha256: 9f7d7d5760e577d626bac8666db2efd6c998d9a24f76f7859dab2e4fee976a22
+  patches:
     - fix-openadas-url.patch
 
 build:
   script: ${{ PYTHON }} -m pip install --no-build-isolation --no-deps -vv .
-  number: 2
+  number: 0
   skip:
     - win
 
